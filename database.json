@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "text": "Go to supermarket",
+    "status": "todo"
+  },
+  {
+    "id": 1769821181211,
+    "text": "TNT",
+    "status": "done"
+  },
+  {
+    "id": 1769821293867,
+    "text": "REMEMBER",
+    "status": "todo"
+  },
+  {
+    "id": 1769821698655,
+    "text": "v",
+    "status": "todo"
+  },
+  {
+    "id": 1769821904851,
+    "text": "uyi",
+    "status": "todo"
+  },
+  {
+    "id": 1769822147721,
+    "text": "TSO",
+    "status": "done"
+  }
+]
